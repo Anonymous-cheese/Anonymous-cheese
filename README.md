@@ -29,10 +29,10 @@ I design, maintain, and troubleshoot large-scale Cisco networks with a focus on 
 
 ---
 
-## 🧰 Featured Projects
+## 🧰 Featured Repos
 
-### **SwitchPort-Resolver**  
-Multi-device GUI parser that correlates ARP and MAC address tables, identifies vendors, and accelerates troubleshooting across multiple Cisco platforms.
+### **[Layer 8 Toolkit](https://github.com/Anonymous-cheese/Layer-8-Toolkit)**
+Portable Windows toolkit for network engineers, combining switchport/ARP correlation with offline subnet, DHCP, DNS, MTU, MAC/OUI, port-reference, and Wi-Fi QR utilities.
 
 ### **PC Hardware Report Generator**  
 PowerShell-based offline analyzer that collects CPU, GPU, memory, disk, and system details into a structured HTML report.
