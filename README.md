@@ -34,6 +34,9 @@ I design, maintain, and troubleshoot large-scale Cisco networks with a focus on 
 ### **[Layer 8 Toolkit](https://github.com/Anonymous-cheese/Layer-8-Toolkit)**
 Portable Windows toolkit for network engineers, combining switchport/ARP correlation with offline subnet, DHCP, DNS, MTU, MAC/OUI, port-reference, and Wi-Fi QR utilities.
 
+### **[Sonos & UniFi STP Analysis](https://github.com/Anonymous-cheese/sonos-unifi-stp)**
+Technical analysis of legacy Sonos spanning tree path costs, RSTP interoperability, Layer 2 loop prevention, and practical configuration guidance for managed UniFi networks.
+
 ### **PC Hardware Report Generator**  
 PowerShell-based offline analyzer that collects CPU, GPU, memory, disk, and system details into a structured HTML report.
 
